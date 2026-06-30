@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grupo VIP</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<script>
+!function(f,b,e,v,n,t,s){
+if(f.fbq)return;
+n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
+n.queue=[];
+t=b.createElement(e);
+t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s);
+}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1531754578051159');
+fbq('track', 'PageView');
+
+window.addEventListener('load', function(){
+  fbq('track', 'ViewContent', {
+    content_name:'Grupo VIP',
+    value:19.90,
+    currency:'BRL'
+  });
+
+  document.querySelector('.cta-btn').addEventListener('click', function(e){
+    e.preventDefault();
+
+    var dest = this.href;
+
+    fbq('track', 'InitiateCheckout', {
+      value:19.90,
+      currency:'BRL'
+    });
+
+    setTimeout(function(){
+      window.location.href = dest;
+    }, 350);
+  });
+});
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1531754578051159&ev=PageView&noscript=1"/>
+</noscript>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#050505;
+  color:#fff;
+  font-family:'Inter',sans-serif;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  max-width:500px;
+  text-align:center;
+}
+
+.card{
+  background:#0f0f0f;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:28px;
+  padding:40px 28px;
+}
+
+.badge{
+  display:inline-block;
+  background:rgba(255,0,0,.12);
+  color:#ff4b4b;
+  border:1px solid rgba(255,0,0,.25);
+  padding:10px 18px;
+  border-radius:999px;
+  font-weight:700;
+  margin-bottom:28px;
+}
+
+.title{
+  font-size:34px;
+  font-weight:800;
+  line-height:1.2;
+  margin-bottom:18px;
+}
+
+.description{
+  color:#b8b8b8;
+  font-size:16px;
+  line-height:1.8;
+  margin-bottom:32px;
+}
+
+.description span{
+  color:#fff;
+  font-weight:700;
+}
+
+.features{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-bottom:36px;
+}
+
+.feature{
+  background:#151515;
+  padding:16px;
+  border-radius:16px;
+  color:#d9d9d9;
+  font-size:14px;
+}
+
+.cta-btn{
+  display:block;
+  width:100%;
+  background:linear-gradient(180deg,#ff2d2d,#c90000);
+  color:#fff;
+  text-decoration:none;
+  padding:20px;
+  border-radius:18px;
+  font-size:19px;
+  font-weight:800;
+  box-shadow:0 0 30px rgba(255,0,0,.35);
+  animation:pulse 1.5s infinite;
+}
+
+.cta-btn small{
+  display:block;
+  margin-top:6px;
+  font-size:13px;
+  font-weight:400;
+  opacity:.85;
+}
+
+.footer{
+  margin-top:22px;
+  color:#777;
+  font-size:12px;
+}
+
+@keyframes pulse{
+  0%{
+    transform:scale(1);
+  }
+  50%{
+    transform:scale(1.03);
+  }
+  100%{
+    transform:scale(1);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <div class="badge">
+      🔥 ACESSO VIP DISPONÍVEL
+    </div>
+
+    <h1 class="title">
+      Grupinho VIP no Telegram
+    </h1>
+
+    <p class="description">
+      O acesso ao grupo exclusivo está disponível neste momento.<br><br>
+      Entre agora para receber as informações completas e continuar para a próxima etapa.<br><br>
+      <span>Disponível apenas para membros.</span>
+    </p>
+
+    <div class="features">
+      <div class="feature">✅ Acesso imediato</div>
+      <div class="feature">✅ Grupo privado e exclusivo</div>
+      <div class="feature">✅ Conteúdo reservado para membros</div>
+      <div class="feature">✅ Entrada limitada</div>
+    </div>
+
+    <!-- TROQUE PELO LINK DO BOT -->
+    <a href="https://t.me/pri_vadinho_bot" class="cta-btn">
+      🔓 ENTRAR NO GRUPO VIP
+      <small>Toque para continuar</small>
+    </a>
+
+    <div class="footer">
+      Conteúdo destinado apenas para maiores de 18 anos.
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
+
